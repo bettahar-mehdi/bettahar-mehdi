@@ -1,40 +1,21 @@
 # 👋 Hi, I’m Mehdi Bettahar
-**Machine Learning Engineer & Data Analyst** | Python, ML, MLOps  
+**Data Analyst & ML/MLOps Engineer** | Python, SQL, Excel/BI, Kedro, MLflow, Docker
 
----
+I turn operational and commercial data into forecasting models, reproducible ML pipelines, and interactive dashboards.
 
-## 🚀 About Me
-I build **data-driven solutions** to solve real-world problems in **finance, healthcare, and life sciences**.  
-I specialize in:
+## Featured Projects
+| Project | Focus | Stack |
+|---|---|---|
+| **Retail Demand Forecasting** | End-to-end time-series forecasting & inventory risk views | Python, Kedro, MLflow, FastAPI, Docker, Plotly Dash |
+| **Diabetes Prediction Pipeline** | Reproducible classification workflow & experiment tracking | Python, Scikit-learn, MLflow, Docker |
+| **MedLab OCR** | Document extraction for structuring lab records | Python, OCR/ML |
+| **Prion Predictor / Speech Chatbot** | Domain & NLP prototypes (bioinformatics / Q&A) | Python, ML, GitHub Actions |
 
-- Machine Learning & Deep Learning (Scikit-learn, XGBoost, TensorFlow, PyTorch)  
-- Data Analysis & Visualization (Pandas, NumPy, Matplotlib, Seaborn)  
-- MLOps & Deployment (Streamlit, FastAPI, Docker, CI/CD)  
-- Bioinformatics & Cheminformatics (RDKit, drug discovery pipelines)  
+## Core Stack
+- **Analytics & BI:** SQL, Excel (Power Query, Power Pivot), Pandas, NumPy, Plotly Dash
+- **ML & MLOps:** Scikit-learn, Kedro, DVC, MLflow, FastAPI, Docker, Git, GitHub Actions
 
-I create **end-to-end ML pipelines**, from raw data preprocessing to production-ready applications.
-
----
-
-## 💼 Featured Projects
-
-| Project | Description | Demo / Repo |
-|---------|-------------|-------------|
-| **CompoundInsight / Prion Predictor** | End-to-end ML + MLOps pipeline predicting bioactivity against prion proteins. | [Repo](https://github.com/bettahar-mehdi/prion_predictor) |
-| **Speech-enabled Chatbot** | NLP-based chatbot using Python for interactive Q&A applications. | [Repo](https://github.com/bettahar-mehdi/speech_enabled_chatbot) |
-
----
-
-## 🛠️ Skills
-- **Programming:** Python, SQL, Bash  
-- **Data Science & ML:** Pandas, NumPy, Scikit-learn, XGBoost, TensorFlow, PyTorch  
-- **MLOps & Deployment:** Streamlit, FastAPI, Docker, GitHub Actions, CI/CD pipelines  
-- **Bioinformatics:** RDKit, cheminformatics, drug discovery ML pipelines  
-
----
-
-## 📫 Contact Me
-- Email: bettahar2000@gmail.com  
-- LinkedIn: [linkedin.com/in/bettahar-mehdi]https://www.linkedin.com/feed/  
-
-
+## Contact
+- Email: bettahar2000@gmail.com
+- GitHub: github.com/bettahar-mehdi
+- LinkedIn: [https://www.linkedin.com/in/mahdi-bettahar/]
